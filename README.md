@@ -5,9 +5,8 @@
 **18yo builder from Ahmedabad, India**  
 *Drones · AI Vision · Neural Networks · Things that fly and think*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/vanshbhansali)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vansh-bhansali-b242ba276/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vanshbhansali234@gmail.com)
-![Location](https://img.shields.io/badge/Ahmedabad%2C%20India-🇮🇳-lightgrey?style=flat-square)
 
 </div>
 
