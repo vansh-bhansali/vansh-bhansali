@@ -16,7 +16,7 @@
 
 I like building things that sit at the edge of software and the physical world — drones that navigate autonomously, neural nets trained from scratch, and AI systems that run on real hardware.
 
-Currently pursuing **B.S. in AI Enginnering @ Penn State Harrisburg** (Fall 2026).
+Currently pursuing **B.S. in Computer Science from Ahmedabad University.
 
 ---
 
